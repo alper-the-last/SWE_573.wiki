@@ -1,6 +1,6 @@
 Welcome to the SWE_573 wiki!
 
-# Chapter I. Refresh Git commands
+# Chapter I - Refresh Git commands
 
 ### 1.  pwd
 print working directory
@@ -23,4 +23,4 @@ set the location where you want to push
 ### 10. git push origin main
 push commits to the repo
 
-# Wikidata
+# Chapter II - Wikidata
