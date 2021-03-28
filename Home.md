@@ -1,6 +1,6 @@
 Welcome to the SWE_573 wiki!
 
-# Refresh Git commands
+# Chapter I. Refresh Git commands
 
 ### 1.  pwd
 print working directory
