@@ -10,7 +10,18 @@
 | 1           | WEEK TOTAL   |  5 hr.    | - |   
 
 # Resources
-
+*[Git set up](https://www.youtube.com/watch?v=9GKpbI1siow&t=55s)<br/>
+*[Git for Ages 4 And up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)<br/>
+*[Markdown](https://docs.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops)
 
 # Useful Info
-
+pwd :print working directory <br/>
+mkdir "new folder" :make directory <br/>
+git status :shows changes made to the repo <br/>
+git checkout -- . :restore the repository from gtihub <br/>
+git add xxx :add the name of the file which is wanted to be added to the staging area <br/>
+git add -A :stage all changes for commit <br/>
+git commint -m "your comment" :commits the changes <br/>
+git remote -v :show where git figures to pull/push the repo <br/>
+git remote set-url origin "link" :set the location where you want to push <br/>
+git push origin main :push commits to the repo
