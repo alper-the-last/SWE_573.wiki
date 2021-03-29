@@ -1,4 +1,4 @@
-# Effort Tracking 
+### Effort Tracking 
 
 | **Week**    | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
@@ -9,12 +9,12 @@
 | 1           | Update Wiki Page   | 30 min     |Documentation |   
 | 1           | WEEK TOTAL   |  5 hr.    | - |   
 
-# Resources
+### Resources
 *[Git set up](https://www.youtube.com/watch?v=9GKpbI1siow&t=55s)<br/>
 *[Git for Ages 4 And up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)<br/>
 *[Markdown](https://docs.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops)
 
-# Useful Info
+### Useful Info
 pwd :print working directory <br/>
 mkdir "new folder" :make directory <br/>
 git status :shows changes made to the repo <br/>
