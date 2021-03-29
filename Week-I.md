@@ -12,8 +12,8 @@
 ### Resources
 *[Git set up](https://www.youtube.com/watch?v=9GKpbI1siow&t=55s)<br/>
 *[Git for Ages 4 And up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)<br/>
-*[Markdown](https://docs.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops)
-*[Wikidata](https://www.wikidata.org/w/api.php)
+*[Markdown](https://docs.microsoft.com/en-us/azure/devops/project/wiki/markdown-guidance?view=azure-devops)<br/>
+*[Wikidata](https://www.wikidata.org/w/api.php)<br/>
 
 ### Useful Info
 pwd :print working directory <br/>
