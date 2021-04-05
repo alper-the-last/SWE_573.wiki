@@ -3,7 +3,7 @@
 Weekly assignments and corresponding resources and progress will be tracked through a separate page
 
 ## Course Outline
-Week I - Introduction to Git
+Week I - [Introduction](https://github.com/alper-the-last/SWE_573/wiki/Week-I)
 
 Week II -
 
