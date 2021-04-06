@@ -1,1 +1,43 @@
 Requirement specifications are in progress
+
+## Requirements
+
+| **No**    | **Description**     | **Requirement Type**    | 
+|:-----------:|:-----------|:-----------:|
+| 1           | System shall enable users to search medical documents from PubMed   |  Functional   | 
+| 2           |  System shall enable users to select a paper from PubMed |  Functional   | 
+| 3           |   System shall retrieve the paper (selected by the user) from PubMed|  Functional   | 
+| 4           |  System shall retrieve entire paper information from PubMed (title, abstract, authors, and keywords)  | Functional    | 
+| 5           |  System shall allow users to tag the retrieved paper with desired tags |  Functional     | 
+| 6           |  System shall associate tags created by the user with the related Wikidata URL |   Functional  | 
+| 7           |   System shall enable users to save their tagged paper|  Functional   | 
+| 8           |  System shall store paper title, authors and added tags  |  Functional   | 
+| 9           |   System shall enable users to search tagged paper.|   Functional  | 
+| 10          |   System shall enable users to filter and sort tagged papers according to title, author and added tags|  Functional   | 
+| 11          |   System shall bind multi words terms for the search feature|  Functional   | 
+| 12         |   System shall notify users of new activity| Functional    | 
+
+## Elicitation Questions
+
+| **No**    | **Description**     | **Status**    | 
+|:-----------:|:-----------|:-----------:|
+| 1           | It is stated that user will be able to create semantic tags. Does this mean that users should be able to create tags different from Wikidata tags   |  | 
+| 2           |  Is it desired that the application automatically tags the paper with the corresponding tags. Will the user manually tag the paper themselves? |  | 
+| 3           |   If so, when a user is tagging a paper, should the application provide auto-fill options to minimize errors?|  | 
+| 4           |  Will there be a limitation on number of tags a user can add to a paper  | | 
+| 5           |  In the project description, it is mentioned that the paper should be associated with wikidata URL. Do we need this feature to observe instances of the tag or is there another purpose behind this request? |  | 
+| 6           |  Is the mentioned application desired for computer use only or is it desired to be compatible with other devices such as mobile phones? |   | 
+| 7           |   It is mentioned that  The W3C Activity Stream 2.0 will be utilized to inform users. Are notification limited to application notifications or other notification methods such as e-mail requested?|  | 
+| 8           |  Are there any restrictions or stipulations on papers?  |  | 
+
+
+
+### Effort
+| **Week**    | **Task**     | **Duration**    | **Type of Work** |
+|:-----------:|:-----------|:-----------:|:-----------|  
+| 1           | System shall enable users to search medical documents from PubMed   | 3 hr.     |Research | 
+| 1           | Set Github   | 30 min.     |Documentation | 
+| 1           | Check Wikidata   | 30 min     |Research|
+| 1           | Learn Markdown Language   | 30 min     |Documentation |  
+| 1           | Update Wiki Page   | 30 min     |Documentation |   
+| 1           | WEEK TOTAL   |  5 hr.    | - | 
