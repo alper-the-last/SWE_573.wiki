@@ -33,7 +33,7 @@ Activity Streams is a JSON syntax for describing activities of web applications 
 
 ## Elicitation Questions
 
-| **No**    | **Description**     | **Status**    | 
+| **No**    | **Question**     | **Status**    | 
 |:-----------:|:-----------|:-----------:|
 | 1           | It is stated that the user will be able to create semantic tags. Does this mean that users should be able to create tags different from Wikidata tags   |  | 
 | 2           |  Is it desired that the application automatically tags the paper with the corresponding tags. Will the user manually tag the paper themselves? |  | 
