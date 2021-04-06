@@ -1,3 +1,15 @@
+## [PubMed](https://pubmed.ncbi.nlm.nih.gov/)
+
+PubMed is a free search engine mainly utilized to access health sciences and biomedical literature. 
+
+## [NCBI Entrez](https://www.ncbi.nlm.nih.gov/books/NBK25500/#chapter1.Introduction)
+
+Entrez is a cross-database text search and retrieval system consisting of PubMed and 38 other literature databases.
+ 
+## [W3C Activity Stream 2.0](https://www.w3.org/TR/2017/REC-activitystreams-core-20170523/#introduction)
+
+Activity Streams is a JSON syntax for describing activities of web applications and services.
+
 ## Requirements
 
 | **No**    | **Description**     | **Requirement Type**    | 
@@ -34,7 +46,7 @@
 | 10           |    |  | 
 
 
-### Effort
+## Effort Tracking
 | **No**    | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
 | 1           |  Analyze project document          | 1 hr     | Research | 
