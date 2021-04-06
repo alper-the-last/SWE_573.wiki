@@ -1,5 +1,3 @@
-Requirement specifications are in progress
-
 ## Requirements
 
 | **No**    | **Description**     | **Requirement Type**    | 
