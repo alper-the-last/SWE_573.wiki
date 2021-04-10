@@ -17,6 +17,11 @@ All information in Wikidata is stored in the form of triples. So, the query serv
 
 For query purposes, items are prefixed with `wd:`, and properties are prefixed with `wdt:`
 
+
+*autocompletion: Ctrl+Space or Alt+Enter or Ctrl+Alt+Enter
+
+
+
 ```python
 
 SELECT ?x ?xLabel 
