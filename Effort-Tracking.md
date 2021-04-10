@@ -1,4 +1,4 @@
-## Week I - Setup
+## Week I - Introduction & Setup
 
 | **No**     | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
@@ -9,7 +9,7 @@
 | 5           | Update Wiki Page   | 30 min     |Documentation |   
 | -          | WEEK TOTAL   |  5 hr.    | - | 
 
-## Week II - Effort Tracking
+## Week II - Requirements Elicitation
 | **No**    | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
 | 1           |  Analyze project document          | 1 hr     | Research | 
@@ -19,7 +19,7 @@
 | 5          | Update Wiki   | 20 min     | Documentation |    
 | -           | WEEK TOTAL   |  4 hr. 20 min    | - | 
 
-## Week III - Effort Tracking
+## Week III - Requirements Validation & Scenarios 
 | **No**    | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
 | 1           |  Analyze project document          | 1 hr     | Research | 
