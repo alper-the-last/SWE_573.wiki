@@ -1,4 +1,13 @@
+## Week I - Effort Tracking
 
+| **No**     | **Task**     | **Duration**    | **Type of Work** |
+|:-----------:|:-----------|:-----------:|:-----------|  
+| 1           | Study Git   | 3 hr.     |Research | 
+| 2           | Set Github   | 30 min.     |Documentation | 
+| 3           | Check Wikidata   | 30 min     |Research|
+| 4           | Learn Markdown Language   | 30 min     |Documentation |  
+| 5           | Update Wiki Page   | 30 min     |Documentation |   
+| -          | WEEK TOTAL   |  5 hr.    | - | 
 
 ## Week II - Effort Tracking
 | **No**    | **Task**     | **Duration**    | **Type of Work** |
