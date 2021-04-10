@@ -18,15 +18,21 @@ All information in Wikidata is stored in the form of triples. So, the query serv
 For query purposes, items are prefixed with `wd:`, and properties are prefixed with `wdt:`
 
 ```python
-SELECT ?x ?xLabel
-WHERE
+
+SELECT ?x ?xLabel 
+WHERE 
 {
-# 
+# Finding different subclasses of elephants
+# The question is : "x is a subclass of elephant"
+
+ #variable    property         item
+  ?x          wdt:P279         wd:Q7378.
 
 
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE]". }
-    
+
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en". }
 }
+    
 ```
 
 
