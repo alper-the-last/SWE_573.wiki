@@ -1,4 +1,4 @@
-## Week I - Effort Tracking
+## Week I - Setup
 
 | **No**     | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
