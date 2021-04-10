@@ -34,5 +34,13 @@ WHERE
 }
     
 ```
+Result:
 
+| **item**     | **itemLabel**     |
+|:-----------:|:-----------|
+| wd:Q133006	|Asian elephant|
+| wd:Q223694	|war elephant|
+| wd:Q3629117	|white elephant|
+| wd:Q5036943	|Captive elephants|
+| wd:Q6353542	|Kallana|
 
