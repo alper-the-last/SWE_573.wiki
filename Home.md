@@ -1,1 +1,14 @@
 Welcome to the SWE_573 wiki!
+
+Weekly assignments, related resources and progress will be tracked through a separate page
+
+## Course Outline
+Week I - [Introduction & Setup](https://github.com/alper-the-last/SWE_573/wiki/Week-I)
+
+Week II - [Requirements Elicitation](https://github.com/alper-the-last/SWE_573/wiki/Week-II)
+
+Week III -
+
+Week IV -
+
+Week V -
