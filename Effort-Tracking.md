@@ -1,6 +1,6 @@
 
-# Week II
-## Effort Tracking
+
+## Week II - Effort Tracking
 | **No**    | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
 | 1           |  Analyze project document          | 1 hr     | Research | 
