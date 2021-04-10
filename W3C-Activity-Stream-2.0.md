@@ -1,0 +1,1 @@
+Activity Streams is a JSON syntax for describing activities of web applications and services.
