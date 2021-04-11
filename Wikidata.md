@@ -28,7 +28,7 @@ SELECT ?x ?xLabel
 WHERE 
 {
 # Finding different subclasses of elephants
-# The question is : "x is a subclass of elephant"
+# The question is: "x has a subclass of elephant"
 
  #variable    property         item
   ?x          wdt:P279         wd:Q7378.
