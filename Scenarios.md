@@ -76,7 +76,7 @@ Tag the document with corresponding tags
 1. System saves the tag added by the user
 2. System allows user to edit the tag
 
-# Scenario 3 Activity Stream
+# Scenario 3 Search and follow another user
 
 A student is interested in glaucoma but does not know where to start. Students check the activity page to gain information from the activities of other users. The student tries to find other users that have searched for “glaucoma” previously and observe other searches and documents viewed by them.
 
