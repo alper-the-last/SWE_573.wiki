@@ -37,7 +37,7 @@ Claudius Hadrian is a geneticist at UMC Utrecht. Claudius found a medical docume
 
 **Goal:** Tag the document with corresponding tags
 
-**Preconditions: **
+**Preconditions:**
 * User has already logged in
 * User has search and found the document
 * User is on the document page
@@ -76,7 +76,7 @@ Minerva Youngblood is an intern med student who is interested in glaucoma. She d
 
 **Goal:** Follow another user with similar interest and get notified when followed user has new activity
 	
-**Preconditions: **
+**Preconditions:**
 * User has already logged in
 * User is on the home page
 
