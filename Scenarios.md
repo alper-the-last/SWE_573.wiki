@@ -2,17 +2,13 @@
 
 Leo Malfoy is a researcher for National Organization for Rare Disorders (NORD). Leo is trying to find new findings concerning the relationship between genetics and sickle cell disease. He wants the system to display articles specifically on sickle cell disease and does not want the system to search each word independently. As he wants to find documents regarding the relationship with genetics, the research wants to filter results to only display documents with genetics on the keywords. Additionally, he would like to sort the results according to the publish date from news to oldest.
 
-## User: 
-Malfoy Leo
+**User:** Malfoy Leo
 
-## Goal: 
-Search and find desired articles via a multi-word term search and specify a constraint on the keywords. 
+**Goal:** Search and find desired articles via a multi-word term search and specify a constraint on the keywords. 
 
-## Preconditions: 
+**Preconditions:** The user has already logged in
 
-The user has already logged in
-
-## Actions:
+**Actions:**
 
 1. Leo adds sickle cell disease as a multi-word term to the search bar and hits the search button
 2. The search results are listed by the system
@@ -27,7 +23,7 @@ The user has already logged in
 11. System changes to document page and displays detailed information about the selected document
 
 
-## Acceptance Criteria:
+**Acceptance Criteria:**
 1. The results displayed are articles about sickle cell disease
 2. The results displayed are articles that have at least 1 keyword and includes the keyword “genetic”
 3. The results are correctly sorted by their published date
@@ -37,20 +33,16 @@ The user has already logged in
 
 Claudius Hadrian is a geneticist at UMC Utrecht. Claudius found a medical document about the relationship between sickle cell disease and genetics. The researcher wants to tag the document with necessary tags so that other users could find the related document easily. The researcher wants to tag the document with the tag for sickle cell disease. After adding the tag, the researcher decides to revise the description added to the tag.
 
-## User:
-Researcher
-## Goal:
+**User:** Researcher
 
-Tag the document with corresponding tags
+**Goal:** Tag the document with corresponding tags
 
-
-## Preconditions: 
-
+**Preconditions: **
 * User has already logged in
 * User has search and found the document
 * User is on the document page
 
-## Actions:
+**Actions:**
 
 1. On the document page, the researcher clicks the “new tag” button
 2. A new window popup is opened by the system
@@ -72,7 +64,7 @@ Tag the document with corresponding tags
 18. User clicks the “SAVE” button on the bottom right corner to tag the document with the necessary tag.
 19. System saves the updated tag
 
-## Acceptance Criteria:
+**Acceptance Criteria:**
 1. System saves the tag added by the user
 2. System allows user to edit the tag
 
@@ -80,18 +72,15 @@ Tag the document with corresponding tags
 
 Minerva Youngblood is an intern med student who is interested in glaucoma. She does not know where to start. She wants to check the activity page to gain information from the activities of other users. Minerva tries to find other users that have searched for “glaucoma” previously and observe other searches and articles viewed by them.
 
-## User:
-Minerva Youngblood
+**User:** Minerva Youngblood
 
-## Goal:
-Follow another user with similar interest and get notified when followed user has new activity
+**Goal:** Follow another user with similar interest and get notified when followed user has new activity
 	
-## Preconditions: 
-
+**Preconditions: **
 * User has already logged in
 * User is on the home page
 
-## Actions:
+**Actions:**
 
 1. Minerva clicks the "users" button on the top right corner of the home page
 2. System redirects the user to the "users" page
@@ -107,6 +96,6 @@ Follow another user with similar interest and get notified when followed user ha
 10. Minerva navigates through the users and click on a user to visit their profile page
 11. Minerva clicks the follow button to follow the desired user.
 
-## Acceptance Criteria:
+**Acceptance Criteria:**
 1. User can follow another user
 2. User gets notified when followed user has new acticity
