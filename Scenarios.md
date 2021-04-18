@@ -28,6 +28,8 @@ Leo Malfoy is a researcher for National Organization for Rare Disorders (NORD). 
 2. The results displayed are articles that have at least 1 keyword and includes the keyword “genetic”
 3. The results are correctly sorted by their published date
 
+**[Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Mockup-Screens)**
+
 
 # Scenario 2 Add and edit a tag
 
@@ -68,6 +70,8 @@ Claudius Hadrian is a geneticist at UMC Utrecht. Claudius found a medical docume
 1. System saves the tag added by the user
 2. System allows user to edit the tag
 
+**[Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Mockup-Screens)**
+
 # Scenario 3 Search and follow another user
 
 Minerva Youngblood is an intern med student who is interested in glaucoma. She does not know where to start. She wants to check the activity page to gain information from the activities of other users. Minerva tries to find other users that have searched for “glaucoma” previously and observe other searches and articles viewed by them.
@@ -94,3 +98,5 @@ Minerva Youngblood is an intern med student who is interested in glaucoma. She d
 **Acceptance Criteria:**
 1. User can follow another user
 2. User gets notified when the followed user has new activity
+
+**[Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Mockup-Screens)**
