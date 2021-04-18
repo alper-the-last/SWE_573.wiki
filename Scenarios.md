@@ -88,12 +88,9 @@ Minerva Youngblood is an intern med student who is interested in glaucoma. She d
 4. Minerva selects interests option to filter
 5. Minerva inputs “glaucoma” and selects the add button to filter the results
 6. The system filters results according to added filter
-7. Minerva clicks the sort button
-8. Minerva selects the “Last activity” option and selects the “newest to oldest” option
-9. The system sorts the results according to their date
-10. Minerva navigates through the users and click on a user to visit their profile page
-11. Minerva clicks the follow button to follow the desired user.
+7. Minerva navigates through the users and click on a user to visit their profile page
+8. Minerva clicks the follow button to follow the desired user.
 
 **Acceptance Criteria:**
 1. User can follow another user
-2. User gets notified when followed user has new acticity
+2. User gets notified when the followed user has new activity
