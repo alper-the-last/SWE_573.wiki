@@ -40,27 +40,27 @@ Claudius Hadrian is a geneticist at UMC Utrecht. Claudius found a medical docume
 **Preconditions:**
 * User has already logged in
 * User has search and found the document
-* User is on the document page
+* User is on the article page
 
 **Actions:**
 
-1. On the document page, the researcher clicks the “new tag” button
+1. On the article page, the researcher clicks the “new tag” button
 2. A new window popup is opened by the system
-3. The researcher views two options in the window. Search by item code or label name
-4. The researcher checks the label name option
-5. The researcher inputs “sickle cell disease” and the system provides an autocomplete option below the input area.
-6. The researcher selects the provided auto-complete which displays “sickle cell disease”
-7. The researcher tries to complete the tag operation
+3. Claudius views two options in the window. Search by item code or label name
+4. Claudius checks the label name option
+5. Claudius inputs “sickle cell disease” and the system provides an autocomplete option below the input area.
+6. Claudius selects the provided auto-complete which displays “sickle cell disease”
+7. Claudius tries to complete the tag operation
 8. The system displays an error message stating that “description must be filled”
-9. User clicks the description area below the search areas to  input a description
-10. User input a description regarding the tag operation
-11. User clicks the “SAVE” button on the bottom right corner to tag the document with the necessary tag.
+9. Claudius clicks the description area below the search areas to  input a description
+10. Claudius inputs a description regarding the tag operation
+11. Claudius clicks the “SAVE” button on the bottom right corner to tag the document with the necessary tag.
 12. The system adds the tag to the document
-13. The researcher clicks on the added tag in order to edit it
+13. Claudius clicks on the added tag in order to edit it
 14. System opens the popup window regarding the “sickle cell disease” tag
-15. User clicks on the “edit” button on the top right area of the window.
+15. Claudius clicks on the “edit” button on the top right area of the window.
 16. System enables editing
-17. User clicks the description area and edits the description message
+17. Claudius clicks the description area and edits the description message
 18. User clicks the “SAVE” button on the bottom right corner to tag the document with the necessary tag.
 19. System saves the updated tag
 
