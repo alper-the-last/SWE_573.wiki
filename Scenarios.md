@@ -84,9 +84,7 @@ Minerva Youngblood is an intern med student who is interested in glaucoma. She d
 
 1. Minerva clicks the "users" button on the top right corner of the home page
 2. System redirects the user to the "users" page
-3. Minerva clicks on the “advanced options” below the search bar
-4. System opens the advanced query options page.
-5. Minerva clicks the filter button to add a filter that will filter the results
+3. Minerva clicks the filter button to add a filter that will filter the results
 4. Minerva selects interests option to filter
 5. Minerva inputs “glaucoma” and selects the add button to filter the results
 6. The system filters results according to added filter
