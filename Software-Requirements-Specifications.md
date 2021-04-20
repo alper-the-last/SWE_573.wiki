@@ -51,5 +51,5 @@
 |47|Infographics|System should provide an option to export information|Functional||
 |48|Login|System shall mandate a user account for each user entering the database.|Functional||
 |49|Login|System shall validate credentials of account prior to access.|Functional||
-|50|Users|System shall have a users page|Functional||
-|51|Users|System shall display user information (name, bio, occupation, interests, and activity) on the user page|Functional|Activity will be only visible for public accounts|
+|50|Users Page|System shall have a users page|Functional||
+|51|Users Page|System shall display user information (name, bio, occupation, interests, and activity) on the user page|Functional|Activity will be only visible for public accounts|
