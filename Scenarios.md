@@ -1,6 +1,6 @@
 # Scenario 1 Search
 
-Leo Malfoy is a researcher for National Organization for Rare Disorders (NORD). Leo is trying to find new findings concerning the relationship between genetics and sickle cell disease. He wants the system to display articles specifically on sickle cell disease and does not want the system to search each word independently. As he wants to find documents regarding the relationship with genetics, the research wants to filter results to only display documents with genetics on the keywords. Additionally, he would like to sort the results according to the publish date from news to oldest.
+Leo Malfoy is a researcher for National Organization for Rare Disorders (NORD). Leo is trying to find new findings concerning the relationship between genetics and sickle cell disease. He wants the system to display articles specifically on sickle cell disease and does not want the system to search each word independently. As he wants to find documents regarding the relationship with genetics, the research will filter results to only display documents with genetics on the keywords. Additionally, he would like to sort the results according to the publish date from newest to oldest.
 
 **User:** Malfoy Leo
 
