@@ -3,7 +3,7 @@
 2. Setup <br>
 [Git Management System](https://github.com/alper-the-last/SWE_573/wiki/Git-Management-System)<br>
 [PubMed](https://github.com/alper-the-last/SWE_573/wiki/PubMed) <br>
-[Wikidata](https://github.com/alper-the-last/SWE_573/wiki/Wikidata)
+[Wikidata](https://github.com/alper-the-last/SWE_573/wiki/Wikidata) <br>
 [Project Description](https://github.com/alper-the-last/SWE_573/wiki/Project-Description)<br>
 3. Requirements Elicitation <br>
 [Elicitation Questions](https://github.com/alper-the-last/SWE_573/wiki/Requirement-Elicitation-Questions)<br>
