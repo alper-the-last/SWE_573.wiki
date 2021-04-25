@@ -10,7 +10,7 @@
 |6|Search|System shall enable users to filter and sort medical articles according to the title, author, date, keywords, and tags|Functional||
 |7|Search|System shall allow users to confine search to desired areas|Functional|Users can utilize advance search options where the search could be confined to only abstract or keywords area of articles|
 |8|Search|System shall allow multi-word search options |Functional|There shall be a difference between multi-term search and single word-based search.|
-|9|Search|System shall record the search history of users to the activity log|Functional||
+|9|Search|System shall record the search history of users|Functional||
 |10|Article Page|System shall have an article page |Functional||
 |11|Article Page|System shall display detailed information (title, abstract, authors, keywords, tags, and PubMed link) about the related article|Functional||
 |12|Article Page|System shall allow users to tag an article through the article page|Functional||
