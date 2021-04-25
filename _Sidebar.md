@@ -1,10 +1,10 @@
 0. [Home](https://github.com/alper-the-last/SWE_573/wiki) <br>
 1. [Time Tracking](https://github.com/alper-the-last/SWE_573/wiki/Effort-Tracking) <br>
 2. Setup <br>
+[Project Description](https://github.com/alper-the-last/SWE_573/wiki/Project-Description)<br>
 [Git Management System](https://github.com/alper-the-last/SWE_573/wiki/Git-Management-System)<br>
 [PubMed](https://github.com/alper-the-last/SWE_573/wiki/PubMed) <br>
 [Wikidata](https://github.com/alper-the-last/SWE_573/wiki/Wikidata) <br>
-[Project Description](https://github.com/alper-the-last/SWE_573/wiki/Project-Description)<br>
 3. Requirements Elicitation <br>
 [Elicitation Questions](https://github.com/alper-the-last/SWE_573/wiki/Requirement-Elicitation-Questions)<br>
 4. Requirements Validation <br>
