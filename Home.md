@@ -3,6 +3,11 @@ Welcome to the SWE_573 wiki!
 Weekly assignments, related resources and progress will be tracked through a separate page
 
 ## Course Outline
+Welcome to the SWE_573 wiki!
+
+Weekly assignments, related resources and progress will be tracked through a separate page
+
+## Course Outline
 0. [Home](https://github.com/alper-the-last/SWE_573/wiki) <br>
 1. [Time Tracking](https://github.com/alper-the-last/SWE_573/wiki/Effort-Tracking) <br>
 2. Setup <br>
