@@ -17,3 +17,4 @@
 [Scenario 2 Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Scenario-2-Mockups)<br>
 [Scenario 3 Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Scenario-3-Mockups)<br>
 5. Project Plan<br>
+6. Design Models<br>
