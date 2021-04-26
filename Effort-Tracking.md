@@ -47,8 +47,7 @@
 ## Week VI - Design
 | **No**    | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
-| 1           |  Finalize requirements           | 1 hr     | Documentation| 
-| 2           |  Record elication question answers            | .5 hr     | Documentation|
-| 3           |  Finalize scenarios          | 1 hr     | Documentation|  
-| 4           |  Finalize mock-ups           | 2.5 hr     | Documentation| 
-| -           | WEEK TOTAL   |  5 hr.    | - |
+| 1           |  Use Case Diagram           | 1 hr     | Documentation| 
+| 2           |  Class Diagram            | 1 hr     | Documentation|
+| 3           |  Sequence Diagram          | 1 hr     | Documentation|  
+| -           | WEEK TOTAL   |   hr.    | - |
