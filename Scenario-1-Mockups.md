@@ -1,4 +1,4 @@
-### Scenario 1
+## Scenario 1
 
 ### Home Page
 ![HomePage](https://github.com/alper-the-last/SWE_573/blob/main/Mockup_Images/1.%20HomePage.png)
