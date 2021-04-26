@@ -18,3 +18,5 @@
 [Scenario 3 Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Scenario-3-Mockups)<br>
 5. Project Plan<br>
 6. Design Models<br>
+[Use Case Overview](https://github.com/alper-the-last/SWE_573/wiki/Use-Case-Diagram)<br>
+[Sequence Diagram - Add Tag](https://github.com/alper-the-last/SWE_573/wiki/Add-Tag-Sequence-Diagram)
