@@ -10,6 +10,10 @@
 4. Requirements Validation <br>
 [Software Requirements Specifications](https://github.com/alper-the-last/SWE_573/wiki/Software-Requirements-Specifications)<br>
 [Glossary](https://github.com/alper-the-last/SWE_573/wiki/Glossary)<br>
-[Scenarios](https://github.com/alper-the-last/SWE_573/wiki/Scenarios)<br>
-[Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Mockup-Screens)<br>
+[Scenario 1 - Search an Article](https://github.com/alper-the-last/SWE_573/wiki/Scenario-1-Search-Article)<br>
+[Scenario 2 - Add a Tag](https://github.com/alper-the-last/SWE_573/wiki/Scenario-2-Add-and-edit-a-tag)<br>
+[Scenario 3 - Follow Another User](https://github.com/alper-the-last/SWE_573/wiki/Scenario-3-Search-and-follow-another-user)<br>
+[Scenario 1 Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Scenario-1-Mockups)<br>
+[Scenario 2 Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Scenario-2-Mockups)<br>
+[Scenario 3 Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Scenario-3-Mockups)<br>
 5. Project Plan<br>
