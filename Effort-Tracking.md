@@ -44,7 +44,7 @@
 | 1           |  F           |  hr     | Documentation| 
 | -           | WEEK TOTAL   |   hr.    | - |
 
-## Week VI - Design
+## Week VI - Design Models
 | **No**    | **Task**     | **Duration**    | **Type of Work** |
 |:-----------:|:-----------|:-----------:|:-----------|  
 | 1           |  Use Case Diagram           | 1 hr     | Documentation| 
