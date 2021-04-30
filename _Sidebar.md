@@ -19,5 +19,5 @@
 5. Project Plan<br>
 6. Design Models<br>
 [Use Case Overview](https://github.com/alper-the-last/SWE_573/wiki/Use-Case-Diagram)<br>
-[Class Diagram]()<br>
-[Sequence Diagram 1 - Add Tag](https://github.com/alper-the-last/SWE_573/wiki/Add-Tag-Sequence-Diagram)<br>
+[Class Diagram](https://github.com/alper-the-last/SWE_573/wiki/UML-Class-Diagram)<br>
+[Sequence Diagrams](https://github.com/alper-the-last/SWE_573/wiki/Add-Tag-Sequence-Diagram)<br>
