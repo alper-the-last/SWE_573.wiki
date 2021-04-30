@@ -18,6 +18,6 @@
 [Scenario 3 - Mockup Screens](https://github.com/alper-the-last/SWE_573/wiki/Scenario-3-Mockups)<br>
 5. Project Plan<br>
 6. Design Models<br>
-[Use Case Overview](https://github.com/alper-the-last/SWE_573/wiki/Use-Case-Diagram)<br>
+[Use Case Overview](https://github.com/alper-the-last/SWE_573/wiki/UML-Use-Case-Diagram)<br>
 [Class Diagram](https://github.com/alper-the-last/SWE_573/wiki/UML-Class-Diagram)<br>
-[Sequence Diagrams](https://github.com/alper-the-last/SWE_573/wiki/Add-Tag-Sequence-Diagram)<br>
+[Sequence Diagrams](https://github.com/alper-the-last/SWE_573/wiki/UML-Sequence-Diagrams)<br>
