@@ -1,5 +1,5 @@
 ## Project Tasks
-![Tasks](https://github.com/alper-the-last/SWE_573/blob/main/Design%20Models/tasks.PNG)
+![Tasks](https://github.com/alper-the-last/SWE_573/blob/main/Design%20Models/tasks2.PNG)
 
 ## Project Gantt Chart
-![Gantt](https://github.com/alper-the-last/SWE_573/blob/main/Design%20Models/gantt.PNG)
+![Gantt](https://github.com/alper-the-last/SWE_573/blob/main/Design%20Models/gantt2.PNG)
